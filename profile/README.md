@@ -3,7 +3,7 @@
 **One-line macOS development environment setup.**
 
 ```bash
-curl -fsSL https://openboot.dev/install | bash
+curl -fsSL https://openboot.dev/install.sh | bash
 ```
 
 No more spending hours configuring a new Mac. OpenBoot installs your entire dev environment — Homebrew, CLI tools, apps, dotfiles — in one command.
